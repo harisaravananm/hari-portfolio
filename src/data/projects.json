@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pqc-killchain",
+    "title": "Post-Quantum Secured Ransomware Kill Chain Detection",
+    "category": "Security / PQC",
+    "badge": "Flagship Research",
+    "thumbnail": "/assets/projects/pqc-killchain.webp",
+    "shortDesc": "Hybrid RF-LSTM threat mitigation engine featuring SHAP/LIME explainability with NIST ML-DSA-65 signatures & ML-KEM-768 key encapsulation.",
+    "longDesc": "Designed an end-to-end cyber threat detection framework that halts ransomware progression along its execution kill chain. Built from eight raw CIC-IDS2018 day-wise CSVs into time-ordered 10-flow windows with 17 features and a block-wise train/validation/test split.",
+    "tech": ["Python", "RF-LSTM", "SHAP / LIME", "ML-DSA-65", "ML-KEM-768", "Wireshark"],
+    "link": "https://github.com/harisaravananm",
+    "github": "https://github.com/harisaravananm",
+    "featured": true,
+    "metrics": "94.67% Accuracy | Macro-F1 0.94",
+    "caseStudy": {
+      "problem": "Multi-stage ransomware progresses through reconnaissance, C2 beaconing, lateral movement, and pre-encryption; standard detectors lack temporal flow context and explainability, while alert feeds remain exposed to future quantum decryption.",
+      "approach": "Constructed time-ordered 10-flow windows (17 features) from eight CIC-IDS2018 day-wise CSVs with block-wise splits to prevent temporal leakage across five classes (Normal, Recon, C2, Lateral, Pre-Encryption). Combined Random Forest (0.30) and LSTM (0.70) with SHAP/LIME attributions and NIST ML-DSA-65 / ML-KEM-768.",
+      "architecture": [
+        "CIC-IDS2018 10-Flow Windows",
+        "Weighted RF (0.30) + LSTM (0.70)",
+        "SHAP & LIME Explainability",
+        "ML-DSA-65 / ML-KEM-768 Alerts"
+      ],
+      "results": "Random Forest 88.82%, LSTM 94.20%, weighted ensemble 94.67% accuracy (macro-F1 0.94). ML-DSA-65 sign 173.5 ms, verify 23.0 ms (hardware/library details pending documentation); tampered alerts rejected. Validated in a Kali Linux VM with tcpdump/Wireshark and written as an IEEE two-column paper.",
+      "limitations": "Stage labels use a proxy mapping from CIC-IDS2018 attack classes rather than live enterprise ransomware traces. TODO: Benchmark on live endpoint telemetry."
+    }
+  },
+  {
+    "id": "quantum-messenger",
+    "title": "Quantum-Resistant Encrypted Messenger",
+    "category": "Security / PQC",
+    "badge": "Cryptography",
+    "thumbnail": "/assets/projects/quantum-messenger.webp",
+    "shortDesc": "Secure messaging architecture hardened with post-quantum key exchange algorithms to prevent harvest-now-decrypt-later attacks.",
+    "longDesc": "Constructed a real-time encrypted messaging channel that withstands quantum cryptanalysis. Implements lattice-based key encapsulation mechanisms for zero-trust session initialization and forward secrecy across insecure networks.",
+    "tech": ["Python", "PQC Primitives", "Cryptography", "WebSockets"],
+    "link": "https://github.com/harisaravananm",
+    "github": "https://github.com/harisaravananm",
+    "featured": true,
+    "metrics": "Lattice Encryption | Zero-Trust",
+    "caseStudy": {
+      "problem": "Classical public-key handshakes are vulnerable to harvest-now-decrypt-later adversaries recording encrypted traffic today for future quantum decryption.",
+      "approach": "Implemented lattice-based key encapsulation for session initialization and forward secrecy over WebSockets.",
+      "architecture": [
+        "Client Session Init",
+        "Lattice Key Encapsulation",
+        "Symmetric Ratchet",
+        "WebSocket Transport"
+      ],
+      "results": "End-to-end encrypted real-time messaging channel with zero-trust session initialization.",
+      "limitations": "TODO: Add measured handshake latency benchmarks and formal security audit notes."
+    }
+  },
+  {
+    "id": "multi-ai-hub",
+    "title": "Hugging Face AI Hub & TTS Spaces",
+    "category": "ML / AI",
+    "badge": "Hugging Face Space",
+    "thumbnail": "/assets/projects/multi-ai-hub.webp",
+    "shortDesc": "Integrated Hugging Face ecosystem hosting multi-modal AI inference, speech synthesis, and sentiment classification models.",
+    "longDesc": "Engineered high-concurrency Hugging Face Spaces incorporating Transformer pipelines for text generation, speech synthesis (TTS), multi-class image recognition, and real-time model benchmarking.",
+    "tech": ["Python", "Gradio", "Transformers", "Hugging Face"],
+    "link": "https://huggingface.co/spaces/HARISARAVANANM/Multi_ai_hub",
+    "github": "https://github.com/harisaravananm",
+    "featured": true,
+    "metrics": "Multi-Model | Public Hub",
+    "caseStudy": {
+      "problem": "Evaluating multiple Transformer pipelines (text generation, TTS, image classification) typically requires separate tools and environments.",
+      "approach": "Unified multi-modal inference pipelines behind a single Gradio interface hosted on Hugging Face Spaces.",
+      "architecture": [
+        "Gradio Input Router",
+        "Transformer Text / TTS",
+        "Vision Classification",
+        "Unified Inference Output"
+      ],
+      "results": "Publicly accessible multi-model Hugging Face Space combining text, speech, and vision inference.",
+      "limitations": "TODO: Document per-model cold-start latency and concurrency limits on free-tier Spaces."
+    }
+  },
+  {
+    "id": "seo-analyzer-pro",
+    "title": "SEO Analyzer Pro",
+    "category": "Web / Tools",
+    "badge": "Edge Add-on",
+    "thumbnail": "/assets/projects/seo-analyzer-pro.webp",
+    "shortDesc": "Microsoft Edge Add-on delivering instant on-page SEO diagnostics, performance audits, and DOM structure metrics.",
+    "longDesc": "Published browser extension that parses page DOM elements in real-time, analyzing meta tags, canonical URLs, heading hierarchies, performance bottlenecks, and keyword frequency.",
+    "tech": ["JavaScript", "WebExtensions API", "Microsoft Edge", "CSS3"],
+    "link": "https://microsoftedge.microsoft.com/addons",
+    "github": "https://github.com/harisaravananm",
+    "featured": true,
+    "metrics": "v1.0.0 Published",
+    "caseStudy": {
+      "problem": "Inspecting meta tags, canonical URLs, and heading hierarchies during development often requires external crawlers or manual DevTools inspection.",
+      "approach": "Built a lightweight WebExtensions API browser extension that parses the active DOM in real time inside Microsoft Edge.",
+      "architecture": [
+        "Active Tab DOM Script",
+        "Meta & Heading Parser",
+        "Keyword & Link Audit",
+        "Popup Diagnostic View"
+      ],
+      "results": "Published on Microsoft Edge Add-ons (v1.0.0, March 2026).",
+      "limitations": "Audits client-rendered DOM state only; does not crawl multi-page sitemaps. TODO: Add direct Edge Add-ons listing URL."
+    }
+  },
+  {
+    "id": "carbon-sense",
+    "title": "Carbon Sense",
+    "category": "Web / Tools",
+    "badge": "Streamlit App",
+    "thumbnail": "/assets/projects/carbon-sense.webp",
+    "shortDesc": "AI-powered emission forecasting and sustainability analytics platform for tracking energy consumption and carbon footprints.",
+    "longDesc": "Built with Streamlit and Plotly to transform raw energy consumption logs into interactive carbon emission telemetry dashboards with time-series forecasting.",
+    "tech": ["Python", "Streamlit", "Pandas", "Plotly"],
+    "link": "https://carbonsense-v2a55acybfgby5bhvzzcc3.streamlit.app/",
+    "github": "https://github.com/harisaravananm",
+    "featured": false,
+    "metrics": "Live Telemetry | Interactive",
+    "caseStudy": {
+      "problem": "Raw energy consumption logs are difficult to interpret into actionable carbon emission forecasts.",
+      "approach": "Applied time-series machine learning forecasting over Pandas pipelines and visualized outputs with Plotly in Streamlit.",
+      "architecture": [
+        "Energy Log Ingestion",
+        "Pandas Feature Pipeline",
+        "Time-Series ML Forecast",
+        "Plotly Dashboard"
+      ],
+      "results": "Deployed live interactive Streamlit dashboard for tracking and forecasting carbon emissions.",
+      "limitations": "TODO: Add forecasting error metrics (MAE/RMSE) from validation runs."
+    }
+  },
+  {
+    "id": "url-health-checker",
+    "title": "URL Health Checker",
+    "category": "Web / Tools",
+    "badge": "Async Utility",
+    "thumbnail": "/assets/projects/url-health-checker.webp",
+    "shortDesc": "High-throughput asynchronous endpoint monitoring tool inspecting HTTP statuses, SSL certificates, and response times.",
+    "longDesc": "Asynchronous Python utility capable of batch auditing up to 50 server endpoints concurrently with real-time latency graphs, status breakdown, and exportable logs.",
+    "tech": ["Python", "aiohttp", "Asyncio", "Streamlit"],
+    "link": "https://huggingface.co/spaces/HARISARAVANANM/url-health-checker",
+    "github": "https://github.com/harisaravananm",
+    "featured": false,
+    "metrics": "50 Concurrent | Async Engine",
+    "caseStudy": {
+      "problem": "Sequential HTTP health checks are slow when auditing dozens of service endpoints.",
+      "approach": "Used Python asyncio and aiohttp to dispatch concurrent endpoint probes with latency and status aggregation.",
+      "architecture": [
+        "Batch URL Input",
+        "Asyncio / aiohttp Pool",
+        "HTTP & SSL Inspector",
+        "Latency Report Export"
+      ],
+      "results": "Audits up to 50 server endpoints concurrently with status breakdown and exportable logs.",
+      "limitations": "TODO: Add timeout/retry configuration details for rate-limited endpoints."
+    }
+  }
+]

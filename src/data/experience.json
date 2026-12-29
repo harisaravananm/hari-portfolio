@@ -1,0 +1,47 @@
+[
+  {
+    "id": "learndepth-internship",
+    "role": "Machine Learning Intern",
+    "company": "LearnDepth (MSME Registered, ISO 9001:2015)",
+    "period": "Aug 2026 - Sep 2026",
+    "description": "Completed the Learning Based Machine Learning Internship Program. Developed machine learning models, exploratory data analysis workflows, and hands-on ML solutions.",
+    "tech": ["Machine Learning", "Python", "Data Modeling", "Scikit-Learn"],
+    "type": "internship"
+  },
+  {
+    "id": "servicenow-internship",
+    "role": "Virtual Internship Trainee — Agentic AI & Systems",
+    "company": "ServiceNow University & SmartBridge (AICTE)",
+    "period": "Jun 2026",
+    "description": "Completed Virtual Internship Program covering Agentic AI, ServiceNow Administration, Flow Designer automations, Automated Test Framework (ATF), and CSA exam preparation.",
+    "tech": ["Agentic AI", "ServiceNow", "System Administration", "Flow Designer"],
+    "type": "internship"
+  },
+  {
+    "id": "hcl-sidc",
+    "role": "AI & Cloud Trainee (NSQF Level 4)",
+    "company": "HCL Technologies Ltd & NCVET",
+    "period": "Apr 2026",
+    "description": "Earned Certificate for Skill Competency in SOAR - AI to Aspire. Completed assessments in AI architectures, cloud systems, and modern protocols.",
+    "tech": ["Cloud Computing", "AI/ML", "Systems Design"],
+    "type": "program"
+  },
+  {
+    "id": "reliance-sidc",
+    "role": "Data Security Management Trainee",
+    "company": "Reliance Foundation Skilling Academy",
+    "period": "Feb 2026",
+    "description": "Completed 150-hour online skilling course in Data Security Management through Skill India Digital Hub.",
+    "tech": ["Data Security", "Network Protection", "Risk Mitigation"],
+    "type": "program"
+  },
+  {
+    "id": "vei-internship",
+    "role": "Data Science and Analytics Intern",
+    "company": "VEI Technologies Pvt Ltd, Chennai",
+    "period": "Feb 11, 2025 - Feb 23, 2025",
+    "description": "Completed intensive 13-day hands-on internship in Data Science and Analytics. Developed data extraction & cleansing pipelines, exploratory visualizations, and predictive models (Cert No: VEI162022025).",
+    "tech": ["Python", "Pandas", "Scikit-learn", "SQL", "Matplotlib"],
+    "type": "internship"
+  }
+]

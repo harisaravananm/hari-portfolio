@@ -1,0 +1,59 @@
+[
+  {
+    "id": "ml-ai",
+    "title": "ML / AI & Data Science",
+    "category": "ML / AI",
+    "icon": "🧠",
+    "description": "Explainable AI, Hybrid Deep Learning models, NLP, and model optimization.",
+    "items": [
+      { "name": "Machine Learning (RF / XGBoost)", "projectId": "pqc-killchain", "projectLabel": "PQC Kill-Chain" },
+      { "name": "Deep Learning (LSTM / CNN)", "projectId": "pqc-killchain", "projectLabel": "PQC Kill-Chain" },
+      { "name": "Explainable AI (SHAP / LIME)", "projectId": "pqc-killchain", "projectLabel": "PQC Kill-Chain" },
+      { "name": "PyTorch & Scikit-Learn", "projectId": "pqc-killchain", "projectLabel": "PQC Kill-Chain" },
+      { "name": "Transformers & Hugging Face", "projectId": "multi-ai-hub", "projectLabel": "Multi AI Hub" },
+      { "name": "Pandas & Data Analytics", "projectId": "carbon-sense", "projectLabel": "Carbon Sense" }
+    ]
+  },
+  {
+    "id": "sec-pqc",
+    "title": "Security & Post-Quantum Cryptography",
+    "category": "Security / PQC",
+    "icon": "🛡️",
+    "description": "NIST PQC standards, ransomware kill-chain analysis, and network defense.",
+    "items": [
+      { "name": "ML-DSA-65 (Digital Signatures)", "projectId": "pqc-killchain", "projectLabel": "PQC Kill-Chain" },
+      { "name": "ML-KEM-768 (Key Encapsulation)", "projectId": "pqc-killchain", "projectLabel": "PQC Kill-Chain" },
+      { "name": "Ransomware Kill Chain Mitigation", "projectId": "pqc-killchain", "projectLabel": "PQC Kill-Chain" },
+      { "name": "Cryptography & Network Security", "projectId": "quantum-messenger", "projectLabel": "Quantum Messenger" },
+      { "name": "CCNA Networking Protocols", "route": "/certifications", "projectLabel": "CCNA Cert" },
+      { "name": "Threat Analysis & Forensic Metrics", "projectId": "pqc-killchain", "projectLabel": "PQC Kill-Chain" }
+    ]
+  },
+  {
+    "id": "web-dev",
+    "title": "Web & Agent Engineering",
+    "category": "Web / Tools",
+    "icon": "⚡",
+    "description": "Modern declarative interfaces, REST APIs, and interactive web tools.",
+    "items": [
+      { "name": "React.js & Modern Frontend", "route": "/", "projectLabel": "This Portfolio" },
+      { "name": "JavaScript (ES6+) & HTML5/CSS3", "projectId": "seo-analyzer-pro", "projectLabel": "SEO Analyzer Pro" },
+      { "name": "Node.js & Express APIs", "projectId": null, "projectLabel": null },
+      { "name": "Streamlit & Gradio Hubs", "projectId": "multi-ai-hub", "projectLabel": "Multi AI Hub" },
+      { "name": "Edge WebExtensions API", "projectId": "seo-analyzer-pro", "projectLabel": "SEO Analyzer Pro" }
+    ]
+  },
+  {
+    "id": "tools-devops",
+    "title": "Tools & Environment",
+    "category": "Web / Tools",
+    "icon": "🛠️",
+    "description": "Production toolchains, containerization, and version control.",
+    "items": [
+      { "name": "Python 3 (Asyncio / Aiohttp)", "projectId": "url-health-checker", "projectLabel": "URL Health Checker" },
+      { "name": "Git & GitHub Workflows", "projectId": "pqc-killchain", "projectLabel": "PQC Kill-Chain" },
+      { "name": "Docker Containerization", "projectId": null, "projectLabel": null },
+      { "name": "Linux Administration (Kali / tcpdump)", "projectId": "pqc-killchain", "projectLabel": "PQC Kill-Chain" }
+    ]
+  }
+]
