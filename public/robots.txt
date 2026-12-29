@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://harisaravananm.github.io/Myportfolio/sitemap.xml
+Sitemap: https://harisaravananm.github.io/hari-portfolio/sitemap.xml
